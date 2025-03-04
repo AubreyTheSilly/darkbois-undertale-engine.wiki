@@ -5,7 +5,7 @@ this is for things like NPCs. in the properties there will be a dialogue variabl
 
 # EDITOR DIALOGUE
 call DialogueHandler.doDialogue using the parameters below! use the await keyword before it if you want to do different dialogue things in order.
-****_NOTE: if you have a cutscene and have a string of dialogue boxes with wait times between them, make sure to set global.can_player_move to false after each dialogue box!_****
+****_NOTE: if you have a cutscene and have a string of dialogue boxes with wait times between them, make sure to set global.can_player_move to false after each dialogue box!_**** ****_NOTE 2: this does not apply to the UTNM variation of the engine!_****
 
 # PARAMETERS
 in order:
@@ -18,4 +18,7 @@ in order:
 this is the confusing stuff.
 - ^[num] - waits for num/10 seconds. e.g. ^5 = 0.5 seconds
 - & - new line. you can also use \n but this exists to stay accurate to Undertale
-- %[face]% - changes the dialogue sprite to face. e.g. %floweynice%. Make sure your dialogue animation is added to DialogueHandler's AnimatedSprite2D. (file located in res://objects/dialogue.tscn) In battle, this can run commands. In the enemy object script, add a case statement to the function spritechange to do so
+- %[face]% - changes the dialogue sprite to face. e.g. %floweynice%. Make sure your dialogue animation is added to DialogueHandler's AnimatedSprite2D. (file located in res://objects/dialogue.tscn) In battle, this can run commands. In the enemy object script, add a case statement to the function _spritechange to do so
+****_FOLLOWING COMMANDS ARE UTNM ONLY._****
+- ~[voice]~ - sets current voice to voice.wav. e.g. ~snd_txtsans~ = voice set to snd_txtsans.wav
+- #[htmlcolor] - sets text color to the html color provided. e.g. #ff0000 = red
