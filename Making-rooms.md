@@ -10,7 +10,7 @@ drag "res://objects/obj_player.tscn" into your scene! the location of your playe
 ## CAMERA
 if your room has a moveable camera, create a Camera2D node and attach the script "res://scripts/scr_camera.gd" (or load "res://objects/obj_camera.tscn"). set the bounds to whatever you want the bounds of the camera to be
 # EXITS/DOORS
-this is a bit confusing so put ur thinking cap on
+this is a bit confusing so put ur thinking cap on\
 remember data.gd's "rooms" array? yeah this is where that comes in. you gotta drag in "res://objects/obj_portal.tscn" and place it, resize it etc. when the player touches this they will be teleported to another room. go to the rooms array in data.gd it should look something like this:\
 `var rooms = [
    "room_fall",
