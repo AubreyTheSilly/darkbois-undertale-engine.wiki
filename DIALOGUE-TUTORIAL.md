@@ -16,9 +16,20 @@ in order:
 
 # DIALOGUE COMMANDS
 this is the confusing stuff.
-- ^[num] - waits for num/10 seconds. e.g. ^5 = 0.5 seconds
-- & - new line. you can also use \n but this exists to stay accurate to Undertale
-- %[face]% - changes the dialogue sprite to face. e.g. %floweynice%. Make sure your dialogue animation is added to DialogueHandler's AnimatedSprite2D. (file located in res://objects/dialogue.tscn) In battle, this can run commands. In the enemy object script, add a case statement to the function _spritechange to do so
+- `^[num]` - waits for num/10 seconds. e.g. `^5` = 0.5 seconds
+- `&` - new line. you can also use \n but this exists to stay accurate to Undertale
+- `%[face]%` - changes the dialogue sprite to face. e.g. %floweynice%. Make sure your dialogue animation is added to DialogueHandler's AnimatedSprite2D. (file located in res://objects/dialogue.tscn) In battle, this can run commands. In the enemy object script, add a case statement to the function _spritechange to do so\
 ****_FOLLOWING COMMANDS ARE UTNM ONLY._****
-- ~[voice]~ - sets current voice to voice.wav. e.g. ~snd_txtsans~ = voice set to snd_txtsans.wav
-- #[htmlcolor] - sets text color to the html color provided. e.g. #ff0000 = red
+- `~[voice]~` - sets current voice to voice.wav. e.g. `~snd_txtsans~` = voice set to snd_txtsans.wav
+- `#[htmlcolor]` - sets text color to the html color provided. e.g. `#ff0000` = set text to red
+
+# DIALOGUE EXAMPLE
+`dialogueHandler.doDialogue("Tra la la.","Wake up and smell the&#ff0000pain.","But...^2&It's still a little&blurry.","hhehehehe")`
+## Result:
+
+![image](https://github.com/user-attachments/assets/bdbaf807-5331-4823-bf5d-c5063c38cef7)\
+![image](https://github.com/user-attachments/assets/4a574987-113a-41aa-ae0c-7d006837f445)\
+![image](https://github.com/user-attachments/assets/ccbc2458-8507-454c-94a1-a1c936653469)\
+![image](https://github.com/user-attachments/assets/4942246c-59d5-4e21-b44d-234fb856f8dd)
+
+
